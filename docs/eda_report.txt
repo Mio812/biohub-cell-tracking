@@ -1,0 +1,43 @@
+=== [1/4] waiting for download to complete ===
+download complete after ~1980s: 
+=== [2/4] extracting ===
+extracted in 293s
+=== [3/4] layout ===
+biohub-cell-tracking-during-development.zip
+sample_submission.csv
+test
+train
+  data/train: 199 zarr, 199 geff
+  data/test: 4 zarr, 0 geff
+80G	data/train
+1.8G	data/test
+=== [4/4] EDA ===
+[train] 199 samples, 2 embryos
+    embryo 44b6: 71 samples
+    embryo 6bba: 128 samples
+[test] 4 samples, 2 embryos
+    embryo 44b6: 2 samples
+    embryo 6bba: 2 samples
+=== per-sample ===
+sample                             shape                   GT nodes  est_total  ratio   edges   div
+44b6_0113de3b                      (100, 64, 256, 256)           52      25755  0.002      50     0
+44b6_0b24845f                      (100, 64, 256, 256)           51      32795  0.002      49     0
+44b6_0c582fdc                      (100, 64, 256, 256)           71      27958  0.003      70     0
+44b6_0db75fae                      (100, 64, 256, 256)          157      15335  0.010     151     0
+44b6_12dfb391                      (100, 64, 256, 256)          788      58672  0.013     773     1
+44b6_144b256d                      (100, 64, 256, 256)          121      65376  0.002     119     0
+44b6_1574802b                      (100, 64, 256, 256)          155      17677  0.009     153     0
+44b6_18ced818                      (100, 64, 256, 256)          100      78644  0.001      99     0
+44b6_1d530831                      (100, 64, 256, 256)          276      35825  0.008     271     0
+44b6_24264f12                      (100, 64, 256, 256)          230      26353  0.009     221     0
+44b6_267148e4                      (100, 64, 256, 256)          280      19130  0.015     277     1
+44b6_2a2eff9f                      (100, 64, 256, 256)          214      56367  0.004     210     1
+GT nearest-neighbour spacing (um): median 23.36  p10 12.72  p90 36.70
+GT per-frame displacement (um):    median 1.82  p90 3.47  p99 6.71  max 11.06
+GT edge temporal span:             dt=1:1.0000
+GT edges spanning >1 frame:        0.0000   <- if large, gap-closing is TRUNK not post-processing
+GT second-daughter edge fraction:  0.0008   <- edge-Jaccard FN cost of ignoring divisions
+GT labelled / estimated total:     median 0.006  min 0.001  max 0.015   <- GT sparsity
+frame dtype uint16  min 12  max 2950  p50 155  p99 1283  p99.9 1913
+=== CHAIN DONE ===
+[exited with code 0]

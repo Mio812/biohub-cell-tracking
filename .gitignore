@@ -1,0 +1,28 @@
+# Whitelist: ignore everything at the top level, then allow only what belongs in the repo.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/src/
+!/scripts/
+!/docs/
+!/final_notebooks/
+!/*.sh
+
+# never: competition data, intermediate outputs, environments, local settings, third-party repos
+/data/
+/work/
+/.venv/
+/external/
+/skills/
+/notebooks/
+/settings.local.json
+/submission.csv
+
+# host-authored text copied from the competition pages
+/docs/competition_overview.txt
+/docs/dataset_description.txt
+
+# python noise
+__pycache__/
+*.pyc
